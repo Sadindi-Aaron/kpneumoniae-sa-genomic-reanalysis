@@ -1,0 +1,6 @@
+Isolate	reference_accession	ANI_percent	mapped_fragments	total_query_fragments	mapped_fraction	ANI_ge_threshold	call_limitations
+ERR3569676	GCF_000240185.1	99.05050	1633	1792	0.91127	True	Single-reference ANI is supportive only
+ERR3569677	GCF_000240185.1	99.01880	1640	1792	0.91518	True	Single-reference ANI is supportive only
+ERR3569679	GCF_000240185.1	98.87300	1594	1801	0.88506	True	Single-reference ANI is supportive only
+SRR21901333	GCF_000240185.1	99.04320	1610	1862	0.86466	True	Single-reference ANI is supportive only
+SRR21901335	GCF_000240185.1	99.05910	1605	1860	0.86290	True	Single-reference ANI is supportive only

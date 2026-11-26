@@ -1,0 +1,37 @@
+# Raw, trimmed, and reference sequence data (retrieved from NCBI SRA / RefSeq)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.fasta
+*.fna
+*.fa
+data/raw_reads/
+data/trimmed_reads/
+data/reference/
+
+# Large alignments, binary files, and heavy intermediate directories (archived on Zenodo)
+*.aln
+*.bam
+*.sam
+*.vcf
+*.gff
+*.gbk
+*.faa
+*.ffn
+results/02_assemblies_qc/assemblies/
+results/02_assemblies_qc/busco/
+results/05_pangenome_phylogeny/prokka/
+
+# Local tool caches
+busco_downloads/
+data/busco_downloads/
+
+# OS, Excel, and RStudio temporary files
+.DS_Store
+Thumbs.db
+~$*
+.Rproj.user/
+.Rhistory
+.RData

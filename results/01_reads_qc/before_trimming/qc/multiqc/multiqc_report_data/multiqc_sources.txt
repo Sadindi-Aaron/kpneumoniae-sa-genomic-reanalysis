@@ -1,0 +1,11 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	ERR3569676_1	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/ERR3569676_1_fastqc.zip
+FastQC	all_sections	ERR3569676_2	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/ERR3569676_2_fastqc.zip
+FastQC	all_sections	ERR3569677_1	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/ERR3569677_1_fastqc.zip
+FastQC	all_sections	ERR3569677_2	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/ERR3569677_2_fastqc.zip
+FastQC	all_sections	ERR3569679_1	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/ERR3569679_1_fastqc.zip
+FastQC	all_sections	ERR3569679_2	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/ERR3569679_2_fastqc.zip
+FastQC	all_sections	SRR21901333_1	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/SRR21901333_1_fastqc.zip
+FastQC	all_sections	SRR21901333_2	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/SRR21901333_2_fastqc.zip
+FastQC	all_sections	SRR21901335_1	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/SRR21901335_1_fastqc.zip
+FastQC	all_sections	SRR21901335_2	/mnt/c/Users/SolTech Hub/Documents/3.2/Data for klebs/rezoo/qc/fastqc/SRR21901335_2_fastqc.zip

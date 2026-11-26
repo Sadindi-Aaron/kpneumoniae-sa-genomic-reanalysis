@@ -1,0 +1,6 @@
+#FILE	NUM_FOUND	ARR-3_4	OqxA_1	OqxB_1	aac(3)-IIa_6	aac(6')-Ib-cr_1	aadA16_1	aadA2_1	aph(3'')-Ib_5	aph(6)-Id_1	blaCTX-M-15_1	blaOXA-181_1	blaOXA-1_1	blaSHV-106_1	blaTEM-1B_1	catA2_1	dfrA12_8	dfrA14_5	dfrA27_1	fosA6_1	fosA_6	mph(A)_2	qnrB6_2	qnrS1_1	sul1_5	sul2_2	tet(D)_1
+scaffold_analysis/assemblies/ERR3569676.fasta	17	90.79	100.00	100.00	.	100.00	100.00	.	100.00	100.00	100.00	.	.	100.00	100.00	100.00	.	.	100.00	100.00	.	.	100.00	.	100.00;100.00	100.00	100.00
+scaffold_analysis/assemblies/ERR3569677.fasta	17	90.79	100.00	100.00	.	100.00	100.00	.	100.00	100.00	100.00	.	.	100.00	100.00	100.00	.	.	100.00	100.00	.	.	100.00	.	100.00	100.00	100.00
+scaffold_analysis/assemblies/ERR3569679.fasta	10	.	100.00	100.00	100.00	100.00	.	.	.	.	100.00	.	100.00	100.00	.	.	.	100.00	.	.	100.00	.	.	.	.	.	100.00
+scaffold_analysis/assemblies/SRR21901333.fasta	12	.	100.00	100.00	.	.	.	97.92	.	.	.	100.00	.	100.00	.	100.00	100.00	.	.	100.00	.	92.40	.	100.00	100.00	100.00	.
+scaffold_analysis/assemblies/SRR21901335.fasta	12	.	100.00	100.00	.	.	.	97.92	.	.	.	100.00	.	100.00	.	100.00	100.00	.	.	100.00	.	100.00	.	100.00	100.00	100.00	.

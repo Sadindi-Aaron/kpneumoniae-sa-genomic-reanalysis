@@ -1,0 +1,24 @@
+# Workflow Scripts, Tools, and Versions
+
+All analyses were executed in an Ubuntu Linux environment using isolated Conda environments (`scripts/envs/`). Every stage script records its exact executed command line (`command.sh`) and logs.
+
+| Script | Tool | Version | Purpose & Key Parameters |
+| :--- | :--- | :--- | :--- |
+| `00_fetch_reference.sh` | NCBI Datasets / curl | — | Retrieval of *K. pneumoniae* HS11286 reference genome (`GCF_000240185.1`) |
+| `02_1_retrieve_sra.sh` | SRA Toolkit (`prefetch`, `fasterq-dump`) | — | Retrieval of paired-end Illumina reads from NCBI SRA (`--split-files`) |
+| `02_2a_read_qc.sh` | FastQC / MultiQC | `v0.12.1` / `v1.33` | Quality assessment of raw reads and aggregated HTML summary reporting |
+| `02_2b_trimming.sh` | fastp | `v0.23.4` | Adapter trimming and quality filtering (--qualified_quality_phred 30) |
+| `02_3a_assembly.sh` | SPAdes | `v3.15.5` | De novo genome assembly (`--careful` option) |
+| `02_3b_quast_qc.sh` | QUAST | `v5.3.0` | Draft assembly contiguity, length, N50, L50, and GC% assessment |
+| `02_3c_busco.sh` | BUSCO | `v5.5.0` | Gene-space completeness assessment (`enterobacterales_odb10`, `-m genome`) |
+| `02_4_fastani.sh` | FastANI | `v1.34` | Whole-genome species confirmation against `GCF_000240185.1` |
+| `02_5_kleborate_mlst.sh` | Kleborate | `v3.2.4` | MLST, species match, resistance, and KpSC virulence screening (`-p kpsc`) |
+| `02_6_amr.sh` | AMRFinderPlus / ResFinder | `v4.2.7` / `v4.7.2` | AMR gene identification (NCBI AMR DB `2026-03-24.1`; ResFinder `--acquired`) |
+| `02_7_virulence_vfdb.sh` | ABRicate | `v1.4.0` | Virulence gene screening against VFDB (`2026-04-03`) |
+| `02_8_mobsuite.sh` | MOB-suite (`mob_recon`) | `v3.1.9` | Plasmid cluster reconstruction, replicon typing, and mobility prediction |
+| `02_9_isescan.sh` | ISEScan | `v1.7.3` | Insertion-sequence and mobile genetic element identification |
+| `02_10_kaptive.sh` | Kaptive (+ Bowtie2 / BLAST+) | `v3.2.1` | Capsular (K) and O-antigen locus typing (`kpsc_k`, `kpsc_o`) & read-mapping check |
+| `02_11_phylogenetics.sh` | Snippy / IQ-TREE / iTOL | `v5.0.0-dev` / `v1.6.12` / `v7.6` | Core-genome SNP calling (ref: `SRR21901333`), ML phylogeny, and visualization |
+| `02_12_pangenome.sh` | Prokka / Panaroo | `v1.15.6` / `v1.3.0` | Whole-genome GFF annotation and pangenome clustering (`--clean-mode strict`) |
+
+All other parameters were set to default unless otherwise noted.

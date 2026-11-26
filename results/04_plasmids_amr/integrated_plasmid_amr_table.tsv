@@ -1,0 +1,13 @@
+Isolate	Reconstructed_plasmid	Plasmid_family_or_replicon	Mobility	Important_AMR_genes	Clinical_significance
+ERR3569676	plasmid_AA554	IncFIB(K)/IncFII(K)/IncR	Conjugative	blaCTX-M-15,blaTEM-1B,qnrB6,sul1,sul2,aadA16,aac(6')-Ib-cr,dfrA27	MDR ESBL-associated plasmid
+ERR3569676	plasmid_AC082	IncF-associated	Mobilizable	tet(D)	Tetracycline resistance plasmid
+ERR3569677	plasmid_AA553	IncFIA(HI1)/IncFIB(K)/IncFII(K)/IncR	Conjugative	blaCTX-M-15,blaTEM-1B,qnrB6,sul1,aadA16,dfrA27,ARR-3,aac(6')-Ib-cr,catA2	MDR ESBL-associated plasmid
+ERR3569677	plasmid_AC082	IncF-associated	Mobilizable	tet(D)	Tetracycline resistance plasmid
+ERR3569679	plasmid_AA457	IncFIA/IncFIB/IncFII/IncR	Mixed	tet(D)	Complex mobilizable plasmid
+ERR3569679	plasmid_AF571	ColRNAI-associated	Mobilizable	dfrA14	Trimethoprim resistance plasmid
+SRR21901333	plasmid_AA038	IncX3/IncL-M	Conjugative	blaOXA-181,qnrS1	Carbapenem resistance dissemination plasmid
+SRR21901333	plasmid_AA405	IncFIB-associated	Conjugative	mph(A),sul1,aadA2,dfrA12	Multidrug resistance plasmid
+SRR21901333	plasmid_AD092	Col plasmid	Mobilizable	catA2	Chloramphenicol resistance plasmid
+SRR21901335	plasmid_AA038	IncX3/IncL-M	Conjugative	blaOXA-181,qnrS1	Carbapenem resistance dissemination plasmid
+SRR21901335	plasmid_AA405	IncFIB-associated	Conjugative	mph(A),sul1,aadA2,dfrA12	Multidrug resistance plasmid
+SRR21901335	plasmid_AD092	Col plasmid	Mobilizable	catA2	Chloramphenicol resistance plasmid

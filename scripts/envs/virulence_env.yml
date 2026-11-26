@@ -1,0 +1,7 @@
+name: virulence_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - virulencefinder

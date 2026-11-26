@@ -1,0 +1,6 @@
+Isolate	Lineage	Total_BUSCOs	Complete_pct	Single_copy_pct	Duplicated_pct	Fragmented_pct	Missing_pct	BUSCO_notation
+ERR3569676	enterobacterales_odb10	440	98.9	98.4	0.5	0.2	0.9	C:98.9%[S:98.4%,D:0.5%],F:0.2%,M:0.9%,n:440
+ERR3569677	enterobacterales_odb10	440	98.9	98.4	0.5	0.2	0.9	C:98.9%[S:98.4%,D:0.5%],F:0.2%,M:0.9%,n:440
+ERR3569679	enterobacterales_odb10	440	98.9	98.4	0.5	0.2	0.9	C:98.9%[S:98.4%,D:0.5%],F:0.2%,M:0.9%,n:440
+SRR21901333	enterobacterales_odb10	440	98.9	98.4	0.5	0.2	0.9	C:98.9%[S:98.4%,D:0.5%],F:0.2%,M:0.9%,n:440
+SRR21901335	enterobacterales_odb10	440	98.9	98.4	0.5	0.2	0.9	C:98.9%[S:98.4%,D:0.5%],F:0.2%,M:0.9%,n:440

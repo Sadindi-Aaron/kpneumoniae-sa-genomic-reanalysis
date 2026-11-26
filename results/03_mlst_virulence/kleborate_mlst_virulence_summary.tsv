@@ -1,0 +1,6 @@
+strain	species	species_match	ST	virulence_score	resistance_score	num_resistance_classes	num_resistance_genes	Yersiniabactin	YbST	Colibactin	CbST	Aerobactin	AbST	Salmochelin	SmST	RmpADC	RmST	rmpA2	K_locus	K_type	K_locus_confidence	O_locus	O_type	O_locus_confidence	Bla_ESBL_acquired	Bla_acquired	Omp_mutations	Col_mutations	Flq_mutations
+ERR3569676	Klebsiella pneumoniae	strong	ST307	0	1	9	15	-	0	-	0	-	0	-	0	-	0	-	KL102	unknown (KL102)	Typeable	OL2α.2	O2β	Typeable	CTX-M-15	-	-	-	GyrA:p.Ser83Ile;ParC:p.Ser80Ile
+ERR3569677	Klebsiella pneumoniae	strong	ST307	0	1	9	14	-	0	-	0	-	0	-	0	-	0	-	KL102	unknown (KL102)	Typeable	OL2α.2	O2β	Typeable	CTX-M-15	-	-	-	GyrA:p.Ser83Ile;ParC:p.Ser80Ile
+ERR3569679	Klebsiella pneumoniae	strong	ST101	1	1	7	7	ybt 13; ICEKp2	303-2LV	-	0	-	0	-	0	-	0	-	KL17	K17	Typeable	OL13	O13	Untypeable	CTX-M-15	OXA-1	-	mgrb:c.G51del	GyrA:p.Ser83Tyr;GyrA:p.Asp87Gly;ParC:p.Ser80Ile
+SRR21901333	Klebsiella pneumoniae	strong	ST307	0	3	8	8	-	0	-	0	-	0	-	0	-	0	-	KL102	unknown (KL102)	Typeable	OL2α.2	O2β	Typeable	-	-	OmpK36:p.134_135insGlyAsp;OmpK35:p.Gly75fs	mgrb:p.Lys2fs	GyrA:p.Ser83Ile;ParC:p.Ser80Ile
+SRR21901335	Klebsiella pneumoniae	strong	ST307	0	3	8	9	-	0	-	0	-	0	-	0	-	0	-	KL102	unknown (KL102)	Typeable	OL2α.2	O2β	Typeable	-	-	OmpK36:p.134_135insGlyAsp;OmpK35:p.Gly75fs	mgrb:p.Lys2fs	GyrA:p.Ser83Ile;ParC:p.Ser80Ile

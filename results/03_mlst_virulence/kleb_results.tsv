@@ -1,0 +1,6 @@
+strain	species	N50	ST	virulence_score	resistance_score	num_resistance_classes	num_resistance_genes
+ERR3569676	Klebsiella pneumoniae	147226	ST307	0	1	10	14
+ERR3569677	Klebsiella pneumoniae	168417	ST307	0	1	10	13
+ERR3569679	Klebsiella pneumoniae	146785	ST101	1	1	7	6
+SRR21901333	Klebsiella pneumoniae	141469	ST307	0	3	8	8
+SRR21901335	Klebsiella pneumoniae	145342	ST307	0	3	8	9

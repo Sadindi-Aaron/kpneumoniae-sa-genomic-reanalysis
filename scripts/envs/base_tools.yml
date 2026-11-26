@@ -1,0 +1,25 @@
+name: base-tools
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.13
+  - conda=26.1.1
+  - setuptools
+  - sra-tools
+  - conda-anaconda-telemetry[version='>=0.3.0']
+  - conda-anaconda-tos[version='>=0.2.2']
+  - conda-content-trust
+  - conda-libmamba-solver
+  - fastani=1.34
+  - isescan=1.7.3
+  - anaconda-anon-usage
+  - anaconda-auth
+  - htslib
+  - samtools
+  - kaptive=3.2.1
+  - ncbi-amrfinderplus
+  - yt-dlp
+  - ffmpeg
+  - libiconv
